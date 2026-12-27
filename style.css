@@ -1,12 +1,13 @@
 body 
 {
     margin: 0;
-    background: #f58cbb;
+    background: #a173cd;
     display: flex;
     justify-content: center;
     min-height: 100vh;
     align-items: center;
     overflow: hidden;
+    font-family: cursive;
 }
 .desk 
 {
@@ -30,8 +31,8 @@ body
     box-sizing: border-box;
     width: 300px;
     height: 150px;
-    border: 3px solid green;
-    background: #cccccc;
+    border: 3px solid rgb(51, 7, 92);
+    background: #ffdef8;
     z-index: 0;
 }
 .magnifying-glass 
